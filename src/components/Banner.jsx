@@ -72,7 +72,7 @@ const Banner = () => {
                <Link to="/vuedocs"><span class="underline">6. Vite Vue + Tailwind CSS 4.0 Setup</span></Link><br></br>
             <Link to="/odoo"><span class="underline">7. Odoo Setup</span></Link><br></br>
             <Link to="/aspnet"><span class="underline">8. ASP.NET Core Web API + SQL Server + Entity Framework Core</span></Link><br></br>
-
+            <Link to="/awsrdspostgresql"><span class="underline">9. How to Connect AWS RDS PostgreSQL Using pgAdmin 4</span></Link>
 
               {/*  <Link to="/awsec2"><span class="underline">6. How to Deploy backend (MongoDB, Node.js, and Express) for create API  on AWS EC2 </span></Link><br></br>*/}
            {/*  <Link to="/firebasetup"><span class="underline">7. Firebase Authentication setup with React </span></Link>

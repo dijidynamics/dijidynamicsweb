@@ -25,6 +25,7 @@ import PrivacyPolicy from './Privacypolicy'
 import Androidapp from './Androidapp'
 import Npmpackages from './Npmpackages'
 import Aspnet from './Aspnet'
+import Awsrdspostgresql from './Awsrdspostgresql'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -55,6 +56,7 @@ function App() {
         <Route path='/androidapp' element={<Androidapp />} />
         <Route path='/npm' element={<Npmpackages />} />
         <Route path='/aspnet' element={<Aspnet />} />
+        <Route path='/awsrdspostgresql' element={<Awsrdspostgresql />} />
     </Routes>
     <Footer />
     </Router>
